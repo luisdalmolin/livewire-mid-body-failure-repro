@@ -35,7 +35,7 @@ This is related to, but distinct from:
 
 Automatically retrying the action would be unsafe because the server may have completed it before the response was lost. The reproduction persists a counter server-side and shows it changed only after reload.
 
-Reproduction repository: `<repository-url>`
+Reproduction repository: https://github.com/luisdalmolin/livewire-mid-body-failure-repro
 
 ## Code snippets to reproduce the issue
 

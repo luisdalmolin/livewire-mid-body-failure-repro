@@ -22,7 +22,7 @@ The relevant source in Livewire v4.3.4 is [`js/request/index.js`](https://github
 ## Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/luisdalmolin/livewire-mid-body-failure-repro.git
 cd livewire-mid-body-failure-repro
 composer install
 cp .env.example .env
